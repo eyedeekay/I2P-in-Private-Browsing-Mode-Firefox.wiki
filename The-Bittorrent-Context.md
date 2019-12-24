@@ -1,0 +1,1 @@
+This is the context which is launched for I2P Bittorrent via i2psnark. TODO: List the characteristics of this identity.

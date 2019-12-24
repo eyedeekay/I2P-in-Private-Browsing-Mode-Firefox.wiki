@@ -1,0 +1,1 @@
+This is the context which is launched for administering the router console, but not the applications it hosts(e-mail, bittorrent). TODO: List the characteristics of this identity.

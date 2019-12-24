@@ -1,0 +1,1 @@
+Multiple tunnels can be used to prevent an adversary running a group of colluding sites from being able to determine if a user is visiting from  the same destination.

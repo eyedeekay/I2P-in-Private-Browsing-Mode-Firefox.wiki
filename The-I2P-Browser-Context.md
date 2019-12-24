@@ -1,0 +1,1 @@
+This is the context which is launched for general I2P Browsing. TODO: List the characteristics of this identity.

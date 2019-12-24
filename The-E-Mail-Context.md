@@ -1,0 +1,1 @@
+This is the context which is launched for general I2P-to-Anywhere e-mail using SusiMail and Postman's services. TODO: List the characteristics of this identity.

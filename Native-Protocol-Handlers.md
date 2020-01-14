@@ -17,6 +17,7 @@ BiglyBT/Snark-RPC
 
  * [BiglyBT RPC Specification](https://github.com/BiglySoftware/BiglyBT-plugin-xmwebui/blob/master/rpc-spec.txt)
  * [BiglyBT Javascript Library](https://github.com/eyedeekay/I2P-in-Private-Browsing-Mode-Firefox/tree/master/torrent)
+ * [Vuze Web Remote Documents](https://wiki.vuze.com/w/Vuze_Web_Remote)
 
 What do we use it for: 
   * To facilitate interaction with the BitTorrent client using the browser only, by:

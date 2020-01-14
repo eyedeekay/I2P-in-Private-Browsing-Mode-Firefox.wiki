@@ -13,7 +13,7 @@ Soon it will be switching from eslint to closure-linter.
 
 ```sudo npm install -g web-ext```
 
-```sudo npm install -g prettify```
+```sudo npm install -g prettier```
 
 ```sudo npm install -g eslint```
 

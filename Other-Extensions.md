@@ -10,6 +10,7 @@ These extensions have been used extensively with this plugin and I don't think t
  * [Snowflake](https://addons.mozilla.org/en-US/firefox/addon/torproject-snowflake/): Users who have both [Snowflake](https://snowflake.torproject.org/) and I2P in Private Browsing installed will have WebRTC Proxy Obedience enforced, but will *not* have the ability to disable WebRTC from the interface and the extension will not disable WebRTC as part of the preliminary adjustments, effectively keeping WebRTC enabled for Snowflake to use. The developers of this plugin support our good friends at [Tor](https://torproject.org).
  * [Privacy Badger](https://addons.mozilla.org/en-US/firefox/addon/privacy-badger17/): Tested to work, no serious concerns.
  * [HTTPS Everywhere](https://addons.mozilla.org/en-US/firefox/addon/https-everywhere/): Tested to work, but it can't help with I2P browsing because we have to use self-signed certificates.
+ * [Onion Browser Button](https://addons.mozilla.org/en-US/firefox/addon/tortm-browser-button): This is an **Unofficial** Tor browsing plugin for Firefox, please apprise yourself of it's use before using it. That said, it works seamlessly with this plugin.
 
 Dangerous Extensions:
 ---------------------

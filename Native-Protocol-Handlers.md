@@ -1,7 +1,7 @@
 I2PControl
 ==========
 
-**Status:** Working but not beautiful interface-wise.
+**Status:** Working.
 
  * [I2PControl Protocol Specification](https://geti2p.net/en/docs/api/i2pcontrol)
  * [I2PControl Javascript Library](https://github.com/eyedeekay/I2P-in-Private-Browsing-Mode-Firefox/tree/master/i2pcontrol)
@@ -13,7 +13,7 @@ What do we use it for:
 BiglyBT/Snark-RPC
 =================
 
-**Status:** Started
+**Status:** Working, but it requires the installation of snark-rpc.
 
  * [BiglyBT RPC Specification](https://github.com/BiglySoftware/BiglyBT-plugin-xmwebui/blob/master/rpc-spec.txt)
  * [BiglyBT Javascript Library](https://github.com/eyedeekay/I2P-in-Private-Browsing-Mode-Firefox/tree/master/torrent)
